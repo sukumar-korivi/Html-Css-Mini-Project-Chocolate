@@ -1,0 +1,132 @@
+/* Universal Selector */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Grouping Selector */
+h1, h2, h3, p {
+  text-align: center;
+  color: #4e342e;
+}
+
+/* Element Selector */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fff8f0;
+}
+
+/* ID Selectors */
+#header {
+  background-color: #3e2334;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 15px;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Home Section */
+#home {
+  background-color: #efebe9;
+  padding: 25px;
+}
+
+#home-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* About Section */
+#about {
+  background-color: #d7ccc8;
+  padding: 25px;
+}
+
+#about-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Recipes Section */
+#recipes {
+  background-color: #f3e5f5;
+  padding: 25px;
+}
+
+#recipe-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+#recipe-list div {
+  background-color: #fff3e0;
+  border-radius: 15px;
+  padding: 15px;
+  width: 270px;
+  box-shadow: 0 0 10px #aaa;
+}
+
+/* Combination Selector */
+section img {
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+/* Add to Cart Button */
+#cart-btn {
+  display: block;
+  margin: 10px auto;
+  background-color: #6d4c41;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#cart-btn:hover {
+  background-color: #4e342e;
+}
+
+/* Video Section */
+#video {
+  background-color: #ffe0b2;
+  padding: 25px;
+}
+
+#video-frame {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+/* Contact & Footer */
+#contact {
+  background-color: #e0f2f1;
+  padding: 25px;
+}
+
+#footer {
+  background-color: #3e2723;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
